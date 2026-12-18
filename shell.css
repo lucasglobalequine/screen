@@ -1,0 +1,68 @@
+@font-face { font-family: "Jost"; src: url("fonts/Jost-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("fonts/Jost-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: #001040;
+  color: #fff;
+  font-family: "Jost", -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+[hidden] { display: none !important; }
+
+#frame { position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: 0; background: #001040; }
+
+#lock {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  text-align: center;
+}
+.mark { height: 90px; width: auto; }
+.eyebrow {
+  margin: 28px 0 36px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #6AC4FF;
+}
+#form { width: 100%; max-width: 520px; }
+#code {
+  display: block;
+  width: 100%;
+  height: 76px;
+  padding: 0 24px;
+  border: 1px solid #223458;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  font: 400 26px "Jost", sans-serif;
+  letter-spacing: 0.08em;
+  text-align: center;
+  outline: none;
+}
+#code::placeholder { color: #6C7BA8; letter-spacing: 0.04em; }
+#code:focus { border-color: #6AC4FF; }
+#go {
+  display: block;
+  width: 100%;
+  height: 76px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+  color: #001040;
+  font: 500 20px "Jost", sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+#go:disabled { opacity: 0.5; }
+#msg { min-height: 28px; margin: 22px 0 0; font-size: 18px; color: #A9B7D0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
